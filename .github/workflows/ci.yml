@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara693
+          ./bin/ara693 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: ./bin/ara693 demo
+      - name: Comando principal no exemplo
+        run: |
+          ./bin/ara693 fila exemplo/estudo.json --inicio 19:00
+          ./bin/ara693 revisar exemplo/estudo.json --notas mat-01=5,bio-01=3,ing-03=2
+          ./bin/ara693 previsao exemplo/estudo.json
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara693 grafico > /tmp/ara693-grafico.svg
+          diff assets/grafico.svg /tmp/ara693-grafico.svg
