@@ -1,0 +1,149 @@
+{
+  "referencia": "2026-12-15",
+  "cartoes": [
+    {
+      "id": "mat-01",
+      "topico": "Matemática",
+      "frente": "Derivada de x³?",
+      "verso": "3x²",
+      "material": {
+        "titulo": "Caderno de cálculo, p. 12"
+      },
+      "repeticoes": 3,
+      "fator_facilidade": 2.5,
+      "intervalo_dias": 16,
+      "proxima_revisao": "2026-12-12",
+      "ultima_nota": 4
+    },
+    {
+      "id": "mat-02",
+      "topico": "Matemática",
+      "frente": "sen²θ + cos²θ = ?",
+      "verso": "1",
+      "material": {
+        "titulo": "Folha de trigonometria"
+      },
+      "repeticoes": 2,
+      "fator_facilidade": 2.36,
+      "intervalo_dias": 6,
+      "proxima_revisao": "2026-12-15",
+      "ultima_nota": 5
+    },
+    {
+      "id": "mat-03",
+      "topico": "Matemática",
+      "frente": "Log de 100 na base 10?",
+      "verso": "2",
+      "repeticoes": 0,
+      "fator_facilidade": 2.5,
+      "intervalo_dias": 0,
+      "proxima_revisao": null
+    },
+    {
+      "id": "his-01",
+      "topico": "História",
+      "frente": "Ano da Proclamação da República?",
+      "verso": "1889",
+      "material": {
+        "titulo": "Resumo: Brasil República"
+      },
+      "repeticoes": 4,
+      "fator_facilidade": 2.6,
+      "intervalo_dias": 30,
+      "proxima_revisao": "2026-12-10",
+      "ultima_nota": 5
+    },
+    {
+      "id": "his-02",
+      "topico": "História",
+      "frente": "Capital do Brasil em 1808?",
+      "verso": "Rio de Janeiro",
+      "repeticoes": 1,
+      "fator_facilidade": 2.5,
+      "intervalo_dias": 1,
+      "proxima_revisao": "2026-12-16",
+      "ultima_nota": 4
+    },
+    {
+      "id": "his-03",
+      "topico": "História",
+      "frente": "Quem assinou a Lei Áurea?",
+      "verso": "Princesa Isabel (1888)",
+      "repeticoes": 0,
+      "fator_facilidade": 2.5,
+      "intervalo_dias": 0,
+      "proxima_revisao": null
+    },
+    {
+      "id": "bio-01",
+      "topico": "Biologia",
+      "frente": "Organela que produz ATP?",
+      "verso": "Mitocôndria",
+      "material": {
+        "titulo": "Atlas de citologia, cap. 3"
+      },
+      "repeticoes": 2,
+      "fator_facilidade": 2.5,
+      "intervalo_dias": 6,
+      "proxima_revisao": "2026-12-14",
+      "ultima_nota": 3
+    },
+    {
+      "id": "bio-02",
+      "topico": "Biologia",
+      "frente": "Fórmula da fotossíntese?",
+      "verso": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+      "repeticoes": 5,
+      "fator_facilidade": 2.7,
+      "intervalo_dias": 45,
+      "proxima_revisao": "2026-12-20",
+      "ultima_nota": 5
+    },
+    {
+      "id": "bio-03",
+      "topico": "Biologia",
+      "frente": "Bases do DNA?",
+      "verso": "A, T, C e G",
+      "repeticoes": 3,
+      "fator_facilidade": 2.36,
+      "intervalo_dias": 15,
+      "proxima_revisao": "2026-12-15",
+      "ultima_nota": 4
+    },
+    {
+      "id": "ing-01",
+      "topico": "Inglês",
+      "frente": "\"Saudade\" em inglês?",
+      "verso": "Longing / missing someone",
+      "repeticoes": 0,
+      "fator_facilidade": 2.5,
+      "intervalo_dias": 0,
+      "proxima_revisao": null
+    },
+    {
+      "id": "ing-02",
+      "topico": "Inglês",
+      "frente": "Passado de \"teach\"?",
+      "verso": "Taught",
+      "material": {
+        "titulo": "Lista de verbos irregulares"
+      },
+      "repeticoes": 2,
+      "fator_facilidade": 2.5,
+      "intervalo_dias": 6,
+      "proxima_revisao": "2026-12-18",
+      "ultima_nota": 4
+    },
+    {
+      "id": "ing-03",
+      "topico": "Inglês",
+      "frente": "\"Although\" significa?",
+      "verso": "Embora / apesar de",
+      "repeticoes": 1,
+      "fator_facilidade": 2.18,
+      "intervalo_dias": 1,
+      "proxima_revisao": "2026-12-13",
+      "ultima_nota": 2
+    }
+  ]
+}
