@@ -1,0 +1,15 @@
+{
+  "name": "ara693-automacoes-de-estudo",
+  "version": "1.0.0",
+  "description": "Revisões e materiais entregues na hora certa: revisão espaçada SM-2 local, fila do dia, previsão de 14 dias e plano de sessão, sem nada sair da máquina.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
